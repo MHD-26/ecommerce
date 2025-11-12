@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <script src="script.js" defer></script>
+</head>
+<body onload="load()">
+
+    <nav class="navbar navbar-primary bg-primary">
+        <div class="container-fluid ">
+            <span class="navbar-brand mb-0 h1">
+                <font face="algerian" style="font-weight:bolder;color: white;"> GL-Commercial </font>
+            </span>
+            <h1  class="col-md-8"> <font face="times new romain"  style="font-weight:bolder;color: white;"> VENTE EN LIGNE </font> </h1>
+
+        </div>
+    </nav>
+
+    <div  style="width:100%;margin-top: 20px; margin-left: 10px;" >
+
+        <div class="container mb-3" id="produit">
+            
+              <h5 class="card-header text-center" >BIENVENUE DANS NOTRE SITE DE VENTE</h5>
+
+            
+
+        </div>
+    </div> 
+
+    <div class="container classe mt-5" id="mt">
+
+        <div class="card col-md-8  offset-6">
+            <div class="mb-4">
+            <h5 class="card-header">INFORMATION DU CLIENT</h5>
+            <div class="card-body">
+                <form action="">
+                    <div class="mb-4">
+                        <label for="nom" class="form-label">Nom Complet</label>
+                        <input type="text" class="form-control" id="nom" placeholder="Nom Complet"><h2></h2>
+                    </div>
+                    <span class="offset-4 text-danger  text-center erreur" id="spanNom"  hidden>Ce champ est obligatoire</span>
+                    <div class="mb-4">
+                        <label class="form-label">Adresse</label>
+                        <input type="text" class="form-control" placeholder="Adresse" id="adresse">
+                    </div>
+                    <span   class="offset-4 text-danger  text-center erreur"  hidden>Ce champ est obligatoire</span>
+                    <div class="mb-4">
+                        <label class="form-label">Telephone</label>
+                        <input type="number" class="form-control" placeholder="Telephone" id="telephone">
+                    </div>
+                    <span   class="offset-4 text-danger  text-center erreur"  hidden>Ce champ est obligatoire</span>
+                   <a href=""> <button class="btn btn-success" onclick="btnValide(event)">Envoyer</button> </a>
+
+                </form>
+
+            </div>
+        </div>
+
+    </div>
+    </div>
+    <div id="information">
+
+    </div>
+    
+</body>
+</html>
